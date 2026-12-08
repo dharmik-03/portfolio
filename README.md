@@ -14,6 +14,7 @@ npm run preview  # preview the build
 
 ## Structure
 
+
 ```
 index.html            same <head>, CDNs (Bootstrap, Font Awesome, AOS, EmailJS) + #root
 public/style.css      copied unchanged from portfolio/style.css
