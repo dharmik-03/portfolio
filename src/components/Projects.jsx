@@ -1,64 +1,64 @@
+
 const projects = [
-  // Project 1: E-Commerce
+  // Project 1: TastyGo
   {
-    title: 'E-Commerce Website',
-    live: 'https://e-commerce-1p.netlify.app/',
-    image: 'img/p2.png',
-    imageAlt: 'E-Commerce Website',
+    title: 'TastyGo – Food Ordering & Delivery Platform',
+    live: 'https://tastygo-project.vercel.app/',
+    image: 'img/p1.png',
+    imageAlt: 'TastyGo Food Ordering and Delivery Platform',
     imageStyle: null,
-    tags: ['HTML', 'CSS', 'Bootstrap', 'JavaScript'],
-    text: 'Modern, responsive e-commerce website with product listings, shopping cart, and a clean, user-friendly shopping experience.',
-    code: 'https://github.com/dharmik-03/Javascript/tree/main/E-Commerce',
+    tags: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'REST API', 'Bootstrap 5'],
+    text: 'A full-stack food ordering platform featuring restaurant browsing, food search, cart management, secure authentication, payment integration, order tracking, and dedicated customer, restaurant partner, and admin dashboards.',
+    code: 'https://github.com/dharmik-03/tastyGo',
   },
-  // Project 2: Construction
+
+  // Project 2: Construction Website
   {
     title: 'Construction Website',
     live: 'https://brikly-construction.vercel.app/',
-    image: 'img/p1.png',
+    image: 'img/p2.png',
     imageAlt: 'Construction Website',
     imageStyle: null,
     tags: ['HTML', 'CSS', 'Bootstrap', 'JavaScript'],
-    text: 'Modern, responsive construction website showcasing services, projects, and company information with a professional design.',
+    text: 'A professional construction business website showcasing company services, completed projects, business information, and attractive layouts with a modern responsive design for a smooth browsing experience across all devices.',
     code: 'https://github.com/dharmik-03/brikly-construction',
   },
-  // Project 3: ToDO
+
+  // Project 3: Oral Care Dental Hospital
   {
-    title: 'ToDO App',
-    live: 'https://todoreactds.vercel.app/',
+    title: 'Oral Care Dental Hospital',
+    live: 'https://oral-care-studio.vercel.app/',
     image: '/img/p3.png',
-    imageAlt: '',
+    imageAlt: 'Oral Care Dental Hospital Website',
     imageStyle: {
       background: 'linear-gradient(135deg,#1a1a2e,#16213e,#0f3460)',
       display: 'flex',
       alignItems: 'center',
       justifyContent: 'center',
     },
-    tags: ['REACT', 'CSS3', 'Bootstrap 5', 'Modern UI'],
-    text: 'A modern and fully responsive ToDo application built with React, Bootstrap 5, and CSS, featuring a clean interface and a smooth user experience across devices.',
-    code: 'https://github.com/dharmik-03/TODO-react/',
+    tags: ['HTML5', 'CSS3', 'JavaScript', 'React.js'],
+    text: 'A modern dental hospital website presenting dental treatments, healthcare services, doctor information, and appointment details through a clean, responsive interface designed to provide visitors with a professional experience.',
+    code: 'https://github.com/dharmik-03/OralCare-Studio',
   },
-  // Project 4: Nature Image Slider
+
+  // Project 4: E-Commerce Website
   {
-    title: 'Nature Image Slider',
-    live: 'https://slider-project-js03.netlify.app/',
-    image: '/img/p4.png',
-    imageAlt: '',
-    imageStyle: {
-      background: 'linear-gradient(135deg,#0b0f1a,#1a1a2e,#16213e)',
-      display: 'flex',
-      alignItems: 'center',
-      justifyContent: 'center',
-    },
-    tags: ['HTML5', 'CSS3', 'JavaScript', 'Responsive'],
-    text: 'Lightweight image slider built with Vanilla JavaScript. Auto-cycles through images with smooth transitions and manual Previous & Next navigation.',
-    code: 'https://github.com/dharmik-03/Javascript/tree/main/slider-project',
+    title: 'E-Commerce Website',
+    live: 'https://e-commerce-1p.netlify.app/',
+    image: 'img/p4.png',
+    imageAlt: 'E-Commerce Website',
+    imageStyle: null,
+    tags: ['HTML', 'CSS', 'Bootstrap', 'JavaScript'],
+    text: 'A responsive online shopping website featuring product listings, product details, shopping cart functionality, and interactive elements with a clean interface designed to deliver a convenient shopping experience.',
+    code: 'https://github.com/dharmik-03/Javascript/tree/main/E-Commerce',
   },
+
   // Project 5: Greenly Landscaping
   {
     title: 'Greenly Landscaping',
     live: 'https://greenly-project.netlify.app/',
     image: '/img/p5.png',
-    imageAlt: '',
+    imageAlt: 'Greenly Landscaping Website',
     imageStyle: {
       background: 'linear-gradient(135deg,#0a1f0e,#1a3a1a,#2d5a27)',
       display: 'flex',
@@ -66,15 +66,16 @@ const projects = [
       justifyContent: 'center',
     },
     tags: ['HTML5', 'CSS3', 'Bootstrap 5', 'Responsive'],
-    text: 'Modern landscaping business website with service showcase, testimonials, image gallery, FAQ section, and professional business-oriented design.',
+    text: 'A modern landscaping business website featuring gardening services, customer testimonials, project galleries, FAQ sections, and professional layouts designed to showcase services and create a strong online presence.',
     code: 'https://github.com/dharmik-03/web-flow-compitition',
   },
-  // Project 6: Weather app
+
+  // Project 6: Weather App
   {
     title: 'Weather App',
     live: 'https://weather-api033.netlify.app/',
     image: '/img/p6.png',
-    imageAlt: '',
+    imageAlt: 'Weather Application',
     imageStyle: {
       background: 'linear-gradient(135deg,#1a1a3e,#2d1b69,#3a0ca3)',
       display: 'flex',
@@ -82,7 +83,7 @@ const projects = [
       justifyContent: 'center',
     },
     tags: ['HTML5', 'CSS3', 'JavaScript', 'Responsive'],
-    text: 'A responsive Weather Application that provides real-time weather information using the OpenWeather API. Users can search for any city to instantly view current weather conditions through a clean and modern interface.',
+    text: 'A responsive weather application integrated with the OpenWeather API, featuring city search, real-time weather updates, temperature details, and current conditions through a clean and user-friendly interface.',
     code: 'https://github.com/dharmik-03/Javascript/tree/main/weather-API',
   },
 ]
@@ -95,6 +96,7 @@ export default function Projects() {
           <h2 className="section-title">Projects</h2>
           <p className="section-subtitle">Things I've built from the ground up</p>
         </div>
+
         <div className="projects-grid" data-aos="fade-up" data-aos-duration="700">
           {projects.map(project => (
             <div
@@ -107,14 +109,18 @@ export default function Projects() {
                 <div className="project-overlay"></div>
                 <span className="project-status">Live</span>
               </div>
+
               <div className="project-body">
                 <h4>{project.title}</h4>
+
                 <div className="project-tags">
                   {project.tags.map(tag => (
                     <span className="project-tag" key={tag}>{tag}</span>
                   ))}
                 </div>
+
                 <p>{project.text}</p>
+
                 <div className="project-actions">
                   <a
                     href={project.live}
@@ -125,6 +131,7 @@ export default function Projects() {
                   >
                     <i className="fas fa-external-link-alt"></i> Live
                   </a>
+
                   <a
                     href={project.code}
                     target="_blank"
